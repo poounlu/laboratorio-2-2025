@@ -8,8 +8,8 @@
 
 # Grupo
 
-- Estudiante 1 (Legajo 1) - cor...@estudiante1.com
-- Estudiante 2 (Legajo 2) - cor...@estudiante2.com
+- Patricio Baldan (195396) - cor...@estudiante1.com
+- Nahuel Vannucci (163088) - cor...@estudiante2.com
 
 # Contexto / Escenario
 
