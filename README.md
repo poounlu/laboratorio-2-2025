@@ -8,8 +8,8 @@
 
 # Grupo
 
-- Estudiante 1 (Legajo 1) - cor...@estudiante1.com
-- Estudiante 2 (Legajo 2) - cor...@estudiante2.com
+- Matias Videla(196660) - matiasvi..@gmail.com
+- Luca De Antoni (200822) - deanto..@gmail.com
 
 # Contexto / Escenario
 
