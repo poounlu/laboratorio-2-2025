@@ -1,10 +1,16 @@
 package ar.edu.unlu.poo.labo2.artefactos;
 
 
+import ar.edu.unlu.poo.labo2.estrategias.EstrategiaDeMejora;
+
 import java.util.*;
 
 public class CatalogoArtefactos {
     Set<Artefacto> conjuntoDeArtefactos = new HashSet<>();
+    private EstrategiaDeMejora estrategiaForja;
+
+    public CatalogoArtefactos(EstrategiaDeMejora estrategiaForja) {
+    }
 
     public void agregarArtefacto(Artefacto unArtefactoNuevo) {
         conjuntoDeArtefactos.add(unArtefactoNuevo);
@@ -38,5 +44,11 @@ public class CatalogoArtefactos {
             return null;
         }
         return Collections.max(conjuntoDeArtefactos, Comparator.comparing(Artefacto::getPoder));
+    }
+
+    public void aplicarMejoras(){
+        for (Artefacto artefacto : conjuntoDeArtefactos){
+            estrategiaForja.mejorar(artefacto);
+        }
     }
 }

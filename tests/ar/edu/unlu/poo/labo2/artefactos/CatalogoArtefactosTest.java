@@ -19,7 +19,7 @@ class CatalogoArtefactosTest {
 
   @BeforeEach
   void setUp() {
-    catalogo = new CatalogoArtefactos();
+    catalogo = new CatalogoArtefactos(estrategiaForja);
     varitaSauco = new Artefacto("Varita de Sauco", 100, "Varita");
     capaInvisibilidad = new Artefacto("Capa de Invisibilidad", 95, "Amuleto");
     pocionMultijugos = new Artefacto("Poción Multijugos", 50, "Poción");
@@ -89,7 +89,7 @@ class CatalogoArtefactosTest {
   @Test
   @DisplayName("Debe devolver null si el catálogo está vacío al buscar el más poderoso")
   void testObtenerMasPoderosoCatalogoVacio() {
-    CatalogoArtefactos catalogoVacio = new CatalogoArtefactos();
+    CatalogoArtefactos catalogoVacio = new CatalogoArtefactos(estrategiaForja);
     assertNull(catalogoVacio.obtenerArtefactoMasPoderoso());
   }
 

@@ -68,7 +68,8 @@ class CatalogoMejoradoTest {
     EstrategiaDeMejora estrategiaJoyería = new JoyeroElfico();
     CatalogoArtefactos catalogo = new CatalogoArtefactos(estrategiaJoyería);
     catalogo.agregarArtefacto(amuletoFuerte);
-    catalogo.agregarArtefacto(pergaminoInutil); // Se agrega para asegurar que no lo modifica.
+      Artefacto pergaminoInutil = null;
+      catalogo.agregarArtefacto(pergaminoInutil); // Se agrega para asegurar que no lo modifica.
 
     catalogo.aplicarMejoras();
 

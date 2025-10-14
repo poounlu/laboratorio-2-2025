@@ -3,6 +3,7 @@ package ar.edu.unlu.poo.labo2.artefactos;
 import java.util.Objects;
 
 public class Artefacto {
+
     private String nombre;
     private int poder;
     private String tipo;
@@ -21,6 +22,10 @@ public class Artefacto {
         return poder;
     }
 
+    public void setPoder(int poder) {
+        this.poder = poder;
+    }
+
     @Override
     public boolean equals(Object o) {
         if (this == o) return true; // misma instancia
@@ -36,5 +41,9 @@ public class Artefacto {
 
     public String getTipo() {
         return tipo;
+    }
+
+    public double getNivelDePoder() {
+        return poder;
     }
 }
