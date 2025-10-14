@@ -8,8 +8,8 @@
 
 # Grupo
 
-- Estudiante 1 (Legajo 1) - cor...@estudiante1.com
-- Estudiante 2 (Legajo 2) - cor...@estudiante2.com
+- Santiago Alexis Franqueira (200847) - san...@gmail.com
+- Bianca Chiaramello (195259) - chi...@gmail.com
 
 # Contexto / Escenario
 
