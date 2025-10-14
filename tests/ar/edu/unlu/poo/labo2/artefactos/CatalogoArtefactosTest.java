@@ -1,4 +1,5 @@
 package ar.edu.unlu.poo.labo2.artefactos;
+import ar.edu.unlu.poo.labo1.artefactos.Artefacto;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
@@ -83,7 +84,7 @@ class CatalogoArtefactosTest {
     Artefacto masPoderoso = catalogo.obtenerArtefactoMasPoderoso();
     assertNotNull(masPoderoso);
     assertEquals("Varita de Sauco", masPoderoso.getNombre());
-    assertEquals(100, masPoderoso.getPoder());
+    assertEquals(100, masPoderoso.getNivelDePoder());
   }
 
   @Test
