@@ -8,8 +8,8 @@
 
 # Grupo
 
-- Estudiante 1 (Legajo 1) - cor...@estudiante1.com
-- Estudiante 2 (Legajo 2) - cor...@estudiante2.com
+- Daddario, Agustin (196658) - cor...@estudiante1.com
+- Coyra, Federico (182939) - cor...@estudiante2.com
 
 # Contexto / Escenario
 
