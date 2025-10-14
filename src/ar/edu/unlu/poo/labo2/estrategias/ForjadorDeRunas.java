@@ -1,6 +1,6 @@
 package ar.edu.unlu.poo.labo2.estrategias;
 
-import ar.edu.unlu.poo.labo1.artefactos.Artefacto;
+import ar.edu.unlu.poo.labo2.artefactos.Artefacto;
 
 public class ForjadorDeRunas implements EstrategiaDeMejora {
     public ForjadorDeRunas() {
